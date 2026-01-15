@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme -->
+    <style name="Base.Theme.Absensi_Karyawan" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+
+    <style name="Theme.Absensi_Karyawan" parent="Base.Theme.Absensi_Karyawan" />
+
+    <!-- 🔥 INI YANG HILANG -->
+    <style name="ShapeAppearanceOverlay.App" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+</resources>
